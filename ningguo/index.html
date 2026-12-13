@@ -23,9 +23,17 @@ html.locked #access-gate{min-height:100vh;min-height:100svh;display:grid;place-i
 #access-message{color:#983b26;min-height:1.6em;margin-top:6px}
 @media print{html.locked #access-gate{display:block;min-height:0;background:none}}
 </style>
-</head>
+<style>
+.mast .hub{display:inline-flex;align-items:center;gap:3px;flex:none;min-height:38px;color:#fff;font-size:14px;font-weight:600;white-space:nowrap;text-decoration:none;padding:0 10px 0 7px;border-radius:9px;border:1px solid #ffffff60}
+.mast .hub span{font:24px/1 Georgia;margin-top:-3px}
+.mast .hub:hover,.mast .hub:focus-visible{background:#ffffff22}
+.gate-back,.detail .offline-link{display:inline-block;color:#174f42;font-size:14px;text-underline-offset:3px;margin:0 0 14px}
+.detail .offline-link{margin:8px 0 0;padding:7px 0}
+@media(max-width:760px){.mast .hub{min-height:34px;font-size:12px;padding:0 5px;gap:2px}.mast .hub span{font-size:20px}.mast .brand h1{font-size:clamp(13px,3.62vw,16px)}.mast .brand p{font-size:11px}.mast-right #toggle-text,.mast-right #text-link{padding:6px;font-size:12px}}
+@media print{.mast .hub,.offline-link,.gate-back{display:none}}
+</style></head>
 <body>
-<section id="access-gate" aria-labelledby="access-title"><div class="access-card">
+<section id="access-gate" aria-labelledby="access-title"><div class="access-card"><a class="gate-back" href="../">‹ 旅行攻略目录</a>
 <p class="eyebrow">皖南川藏线 · 自驾攻略</p><h1 id="access-title">宁国红杉林自驾</h1>
 <p>输入分享密码，查看路线地图和文字攻略。</p>
 <form id="access-form">
@@ -36,7 +44,7 @@ html.locked #access-gate{min-height:100vh;min-height:100svh;display:grid;place-i
 </form>
 <noscript>请启用 JavaScript 后再输入密码。</noscript>
 </div></section>
-<header class="mast"><div class="brand"><span class="mark" aria-hidden="true"><svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M20 3 9 18h6L6 28h11v6h6v-6h11l-9-10h6L20 3Z"/><path d="M4 37c6-3 9 2 16 0s10-1 16 0"/></svg></span><div><h1 tabindex="-1">宁国红杉林自驾</h1><p>海创园 → 红杉林 → 桃岭 → 月亮湾</p></div></div><div class="mast-right"><a id="text-link" href="?view=itinerary">完整文字版 →</a><div class="metric"><strong>2 天</strong><span>自驾行程</span></div><div class="metric"><strong>海创园</strong><span>起点与返程终点</span></div><div class="metric"><strong>红杉林 · 桃岭</strong><span>西线为主 · 东线备选</span></div></div></header>
+<header class="mast"><div class="brand"><a class="hub" href="../" aria-label="返回旅行攻略目录" title="旅行攻略目录"><span aria-hidden="true">‹</span>目录</a><div><h1 tabindex="-1">宁国红杉林自驾</h1><p>海创园 → 红杉林 → 桃岭 → 月亮湾</p></div></div><div class="mast-right"><a id="text-link" href="?view=itinerary">完整文字版 →</a><div class="metric"><strong>2 天</strong><span>自驾行程</span></div><div class="metric"><strong>海创园</strong><span>起点与返程终点</span></div><div class="metric"><strong>红杉林 · 桃岭</strong><span>西线为主 · 东线备选</span></div></div></header>
 <main class="workspace" id="workspace">
 <aside class="rail" id="rail" aria-label="行程面板">
 <section class="hero"><p class="eyebrow">皖南川藏线 · 周五至周六</p><h2>红杉林划船，走桃岭西出</h2><p>返程默认走板桥、桃岭六道弯和月亮湾。经储家滩的宁国东出留作备选。</p><div class="duo"><div class="tile"><small>周五 · 海创园出发</small><strong>18:00</strong></div><div class="tile"><small>周六 · 红杉林划船</small><strong>05:30–08:00</strong></div></div><div class="chips"><span class="chip">18:00 出发 · 去程 185.7 公里</span><span class="chip">西出主线 · 东出备选</span></div></section>
